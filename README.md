@@ -53,7 +53,6 @@ project/
 ├── similarity_engine.py
 ├── demo.py
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
